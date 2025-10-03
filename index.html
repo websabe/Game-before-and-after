@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لعبة قبل وبعد - 36 سؤال</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1 class="title">🎮 لعبة قبل وبعد 🎮</h1>
+        </div>
+
+        <div class="score-board">
+            <div>النقاط: <span id="score">0</span></div>
+            <div>السؤال: <span id="current-question">1</span> من 36</div>
+            <div>الإجابات الصحيحة: <span id="correct-answers">0</span></div>
+        </div>
+
+        <div class="question-area">
+            <div class="question-text" id="question-text">السؤال سيظهر هنا</div>
+            
+            <div class="cards-container">
+                <div class="card selected" id="main-card">
+                    <div class="card-content" id="main-content">1️⃣</div>
+                    <div class="card-label" id="main-label">الرقم 1</div>
+                </div>
+            </div>
+
+            <div class="options-container" id="options-container">
+                <!-- خيارات السؤال ستضاف هنا عبر JS -->
+            </div>
+        </div>
+
+        <div class="game-complete" id="game-complete">
+            <div class="complete-title">🎉 مبروك! أنهيت اللعبة! 🎉</div>
+            <div class="final-score" id="final-score-text"></div>
+            <button class="restart-btn" onclick="restartGame()">العب مرة أخرى</button>
+        </div>
+    </div>
+
+    <div class="feedback" id="feedback">
+        <div class="feedback-icon" id="feedback-icon"></div>
+        <div class="feedback-text" id="feedback-text"></div>
+        <button class="next-btn" onclick="nextQuestion()">السؤال التالي</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
